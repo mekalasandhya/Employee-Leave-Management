@@ -1,0 +1,306 @@
+/* ===== Global Colorful Background (Gradient) ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    /* Beautiful multi-color gradient background */
+    background: linear-gradient(135deg, #1e3c72, #2a5298, #4facfe, #00f2fe);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+
+    background-attachment: fixed;
+}
+
+/* Animation for moving gradient */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== Global Body Background ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    background-attachment: fixed;
+}
+
+/* ===== Container Box ===== */
+.container {
+    width: 420px;
+    margin: 80px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+/* ===== Input Boxes ===== */
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+/* ===== Buttons ===== */
+button {
+    width: 95%;
+    padding: 12px 20px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* ===== Error Message ===== */
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+/* ===== Header/Footer basic styling (optional) ===== */
+header, footer {
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+/* ========== TABLE DESIGN ========== */
+
+.page-container {
+    width: 90%;
+    margin: 40px auto;
+    background: rgba(255,255,255,0.95);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th, .table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.table-header {
+    background: #007bff;
+    color: white;
+}
+
+/* Buttons inside table */
+.btn {
+    padding: 8px 15px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.approve {
+    background: #34a853;
+}
+
+.reject {
+    background: #e84545;
+}
+
+.back {
+    background: #007bff;
+}
+/* ===== Dashboard Container ===== */
+.dashboard-container {
+    width: 70%;
+    margin: 40px auto;
+    background: rgba(255,255,255,0.85);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* ===== Dashboard Title ===== */
+.dashboard-title {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.welcome-text {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* ===== Dashboard Cards ===== */
+.dashboard-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.dash-card {
+    width: 260px;
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.dash-card:hover {
+    transform: scale(1.07);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.45);
+}
+
+/* Blue card */
+.card-blue {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+/* Red card */
+.card-red {
+    background: linear-gradient(135deg, #e84545, #a71d31);
+}
+
+.dash-card h3 {
+    margin-bottom: 10px;
+}
+
+.dash-card p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+/* Green card */
+.card-green {
+    background: linear-gradient(135deg, #34a853, #1e7d32);
+}
+/* ===== Apply Leave Form Container ===== */
+.form-container {
+    width: 45%;
+    margin: 40px auto;
+    background: rgba(255,255,255,0.85);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.3);
+}
+
+.form-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Form styling */
+.leave-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.leave-form label {
+    font-weight: bold;
+}
+
+.leave-form input {
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.success-message {
+    margin-top: 10px;
+    color: green;
+    font-weight: bold;
+    text-align: center;
+}
+/* ===== Status Badges ===== */
+.status {
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+}
+
+.status.approved {
+    background: #34a853;
+}
+
+.status.rejected {
+    background: #e84545;
+}
+
+.status.pending {
+    background: #fbbc04;
+    color: black;
+}
+/* ---------- TABLE CONTAINER ---------- */
+.table-container {
+    width: 90%;
+    margin: 20px auto;
+    background: transparent;
+}
+
+/* ---------- TABLE TITLE ---------- */
+.table-title {
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* ---------- MAIN TABLE ---------- */
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* ---------- TABLE HEADER ---------- */
+.styled-table thead tr {
+    background: #007bff;
+    color: white;
+    text-align: left;
+    font-weight: bold;
+}
+
+.styled-table th,
+.styled-table td {
+    padding: 12px 18px;
+    border-bottom: 1px solid #e2e2e2;
+}
+
+/* Row hover effect */
+.styled-table tbody tr:hover {
+    background: #f1f7ff;
+}
+
+/* Last row border remove */
+.styled-table tbody tr:last-of-type {
+    border-bottom: none;
+}
+
